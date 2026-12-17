@@ -300,14 +300,9 @@
           "component": "steamclient",
           "binary": "D:\\a\\_temp\\stable-win64\\steamclient64.dll",
           "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
-          "entry_count": 24,
+          "entry_count": 32,
           "missing_targets": [
-            "BuildSpawnEnvBlock",
-            "GetAppIDForCurrentPipe",
-            "GetOrAddAppData",
-            "KeyValues_FindOrCreateKey",
-            "LicenseDirtyFlagStore",
-            "ProcessPendingLicenseUpdates"
+            "BuildSpawnEnvBlock"
           ],
           "file": "pattern/steamclient/ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5.toml"
         },
@@ -315,11 +310,8 @@
           "component": "steamui",
           "binary": "D:\\a\\_temp\\stable-win64\\SteamUI.dll",
           "sha256": "b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21",
-          "entry_count": 8,
-          "missing_targets": [
-            "CSteamUIAppControllerRunFrame",
-            "MarkAppChange"
-          ],
+          "entry_count": 10,
+          "missing_targets": [],
           "file": "pattern/steamui/b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21.toml"
         }
       ]
