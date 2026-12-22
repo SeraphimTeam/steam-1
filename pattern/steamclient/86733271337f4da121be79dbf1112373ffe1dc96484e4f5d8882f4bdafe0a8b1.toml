@@ -103,6 +103,16 @@ name = "LoadPackage"
 rva = "0x58BEE0"
 sig = "44 89 44 24 18 53 55 56 57 41 55"
 
+[0xC821FCA7]
+name = "LicenseDirtyFlagStore"
+rva = "0xABF2A1"
+sig = "C6 87 08 24 00 00 01 C7 87 38 26 00 00 00 00 00 00"
+
+[0xF7B1F7AA]
+name = "LicenseListChangedFlag"
+rva = "0xABF0FE"
+sig = "C6 87 A8 23 00 00 00 0F 95 C0"
+
 [0xC451039D]
 name = "MarkLicenseAsChanged"
 rva = "0xAD5750"
