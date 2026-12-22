@@ -12,15 +12,15 @@
       "filename": "steamclient64.dll",
       "path": "D:\\a\\_temp\\stable-win64\\steamclient64.dll",
       "component": "steamclient",
-      "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
-      "size": 29459608
+      "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+      "size": 29461656
     },
     {
       "filename": "SteamUI.dll",
       "path": "D:\\a\\_temp\\stable-win64\\SteamUI.dll",
       "component": "steamui",
-      "sha256": "b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21",
-      "size": 22333080
+      "sha256": "8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145",
+      "size": 22331544
     }
   ],
   "branches": {
@@ -151,8 +151,8 @@
             {
               "filename": "steamclient64.dll",
               "path": "D:\\a\\_temp\\stable-win64\\steamclient64.dll",
-              "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
-              "size": 29459608,
+              "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+              "size": 29461656,
               "accepted_descriptors": 114
             }
           ]
@@ -274,8 +274,8 @@
             {
               "filename": "SteamUI.dll",
               "path": "D:\\a\\_temp\\stable-win64\\SteamUI.dll",
-              "sha256": "b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21",
-              "size": 22333080,
+              "sha256": "8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145",
+              "size": 22331544,
               "accepted_descriptors": 106
             }
           ]
@@ -287,10 +287,10 @@
         {
           "component": "steamclient",
           "binary": "D:\\a\\_temp\\stable-win64\\steamclient64.dll",
-          "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
+          "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
           "interface_count": 2,
           "missing_interfaces": [],
-          "file": "ipc/steamclient/ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5.toml"
+          "file": "ipc/steamclient/86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1.toml"
         }
       ]
     },
@@ -299,20 +299,22 @@
         {
           "component": "steamclient",
           "binary": "D:\\a\\_temp\\stable-win64\\steamclient64.dll",
-          "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
-          "entry_count": 32,
+          "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+          "entry_count": 30,
           "missing_targets": [
-            "BuildSpawnEnvBlock"
+            "BuildSpawnEnvBlock",
+            "LicenseDirtyFlagStore",
+            "LicenseListChangedFlag"
           ],
-          "file": "pattern/steamclient/ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5.toml"
+          "file": "pattern/steamclient/86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1.toml"
         },
         {
           "component": "steamui",
           "binary": "D:\\a\\_temp\\stable-win64\\SteamUI.dll",
-          "sha256": "b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21",
+          "sha256": "8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145",
           "entry_count": 10,
           "missing_targets": [],
-          "file": "pattern/steamui/b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21.toml"
+          "file": "pattern/steamui/8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145.toml"
         }
       ]
     },
