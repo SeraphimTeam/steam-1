@@ -300,11 +300,9 @@
           "component": "steamclient",
           "binary": "D:\\a\\_temp\\beta-win64\\steamclient64.dll",
           "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
-          "entry_count": 30,
+          "entry_count": 32,
           "missing_targets": [
-            "BuildSpawnEnvBlock",
-            "LicenseDirtyFlagStore",
-            "LicenseListChangedFlag"
+            "BuildSpawnEnvBlock"
           ],
           "file": "pattern/steamclient/86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1.toml"
         },
